@@ -22,9 +22,9 @@ Put every parameter into a separate line in function definitions.
 
 Explicitly declare the types of variables, don't use "var".
 
-If an object is created that implements IDisposable interface, then please take care of its disposal. Either it must be stored in another object that will dispose it, or you need to dispose it explicitly after usage.
+If an object is created that implements IDisposable interface, then please take care of its disposal. Either it must be stored in another object that will dispose it, or you need to dispose it explicitly after usage. Do it in a fail safe way, expecting exceptions from the code.
 
-If a COM object is created then, please take care of its release. Please take care about reference count of COM objects.
+If a COM object is created, then please take care of its release. Please take care about reference count of COM objects. Do it in a fail safe way, expecting exceptions from the code.
 
 Please take care of localization/internationalization of source code. The used strings need to be taken from resources, so they are localizable for different cultures.
 
@@ -36,7 +36,7 @@ Use Themed controls from the own controls folder, if available. If something is 
 
 This is a multilingual application. If any strings can appear in the GUI, then store them in Resources of the application or in the resources of the Form. Assume that the text of any exception also can appear in the GUI. Format the strings using the "string.Format" method. Automatically provide translations of the strings in all supported cultures in the correponsing resx files. Take care of different Date and Time formats, some cultures also may have different calendars that are far apart from the western Gregorian calender. Internally use UTC date and time for saving and loading, if time component is important. The dialogs may need to work with light theme, with dark theme, with left-to-right writing direction and with right-to-left writing direction.
 
-Take care, that there may be differences on system with the order of bytes, the data stored at disk must be stored and read in a platform-independent way. Texts are preferably stored in UTF-8 for western cultures and in UTF-16, where it is preferable. Expect different file formats, when loading texts.
+Take care, that there may be differences on systems with the order of bytes, the data stored at disk must be stored and read in a platform-independent way. Texts are preferably stored in UTF-8 for western cultures and in UTF-16, where it is preferable. Expect different file formats, when loading texts.
 
 Whenever a non-GUI method is designed, also design one or several test methods for it. For GUI methods append the needed test steps (test description and expected result) to an HTML documentation file that contains all steps that need to be done by the user for testing the application.
 
