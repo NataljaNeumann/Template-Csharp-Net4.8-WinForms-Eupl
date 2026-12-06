@@ -62,20 +62,23 @@ namespace Template.Forms
             LinkLabelLinkClickedEventArgs oArgs
             )
         {
-            string sLicenceFolder = System.IO.Path.Combine(Application.StartupPath, "Licence");
-            string sLanguageCode =
+            string strLicenceFolder = System.IO.Path.Combine(Application.StartupPath, "Licence");
+            string strLanguageCode =
                 System.Globalization.CultureInfo.CurrentUICulture.TwoLetterISOLanguageName
                     .ToLowerInvariant();
 
-            string sLocalizedHtml = System.IO.Path.Combine(
-                sLicenceFolder,
-                "licence-" + sLanguageCode + ".html");
+            string strFullyLocalizedHtml = System.IO.Path.Combine(
+                strLicenceFolder,
+                "licence-" + 
+                System.Globalization.CultureInfo.CurrentUICulture.Name.ToLowerInvariant() + 
+                ".html");
 
-            if (System.IO.File.Exists(sLocalizedHtml))
+            // First test the fully localized HTML
+            if (System.IO.File.Exists(strFullyLocalizedHtml))
             {
                 try
                 {
-                    System.Diagnostics.Process.Start(sLocalizedHtml);
+                    System.Diagnostics.Process.Start(strFullyLocalizedHtml);
                     return;
                 }
                 catch
@@ -83,31 +86,70 @@ namespace Template.Forms
                     // ignore
                 }
             }
-            else
-            {
-                string sLocalizedRtf = System.IO.Path.Combine(
-                    sLicenceFolder,
-                    "EUPL-" + sLanguageCode + ".rtf");
 
-                if (System.IO.File.Exists(sLocalizedRtf))
+
+            string strLocalizedHtml = System.IO.Path.Combine(
+                strLicenceFolder,
+                "licence-" + strLanguageCode + ".html");
+
+            // Then test localized HTML
+            if (System.IO.File.Exists(strLocalizedHtml))
+            {
+                try
                 {
-                    try
-                    {
-                        System.Diagnostics.Process.Start(sLocalizedRtf);
-                        return;
-                    }
-                    catch
-                    {
-                        // ignore
-                    }
+                    System.Diagnostics.Process.Start(strLocalizedHtml);
+                    return;
+                }
+                catch
+                {
+                    // ignore
                 }
             }
 
-            string sEnglishHtml = System.IO.Path.Combine(sLicenceFolder, "licence-en.html");
+
+            // Then test fully localized RTF
+            string strFullyLocalizedRtf = System.IO.Path.Combine(
+                strLicenceFolder,
+                "EUPL-" +
+                System.Globalization.CultureInfo.CurrentUICulture.Name + 
+                ".rtf");
+
+            if (System.IO.File.Exists(strFullyLocalizedRtf))
+            {
+                try
+                {
+                    System.Diagnostics.Process.Start(strFullyLocalizedRtf);
+                    return;
+                }
+                catch
+                {
+                    // ignore
+                }
+            }
+
+            // Then test RTF
+            string strLocalizedRtf = System.IO.Path.Combine(
+                strLicenceFolder,
+                "EUPL-" + strLanguageCode + ".rtf");
+
+            if (System.IO.File.Exists(strLocalizedRtf))
+            {
+                try
+                {
+                    System.Diagnostics.Process.Start(strLocalizedRtf);
+                    return;
+                }
+                catch
+                {
+                    // ignore
+                }
+            }
+
+            string strEnglishHtml = System.IO.Path.Combine(strLicenceFolder, "licence-en.html");
 
             try
             {
-                System.Diagnostics.Process.Start(sEnglishHtml);
+                System.Diagnostics.Process.Start(strEnglishHtml);
                 return;
             }
             catch
@@ -120,6 +162,7 @@ namespace Template.Forms
                 }
                 catch
                 {
+                    // Last chance: show at least the about dialog
                     using (var oAboutForm = new About())
                     {
                         oAboutForm.ShowDialog(this);
