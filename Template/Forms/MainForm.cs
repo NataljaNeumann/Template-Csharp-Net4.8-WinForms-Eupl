@@ -62,7 +62,70 @@ namespace Template.Forms
             LinkLabelLinkClickedEventArgs oArgs
             )
         {
-            System.Diagnostics.Process.Start(System.IO.Path.Combine(Application.StartupPath, "Licence.html"));
+            string sLicenceFolder = System.IO.Path.Combine(Application.StartupPath, "Licence");
+            string sLanguageCode =
+                System.Globalization.CultureInfo.CurrentUICulture.TwoLetterISOLanguageName
+                    .ToLowerInvariant();
+
+            string sLocalizedHtml = System.IO.Path.Combine(
+                sLicenceFolder,
+                "licence-" + sLanguageCode + ".html");
+
+            if (System.IO.File.Exists(sLocalizedHtml))
+            {
+                try
+                {
+                    System.Diagnostics.Process.Start(sLocalizedHtml);
+                    return;
+                }
+                catch
+                {
+                    // ignore
+                }
+            }
+            else
+            {
+                string sLocalizedRtf = System.IO.Path.Combine(
+                    sLicenceFolder,
+                    "EUPL-" + sLanguageCode + ".rtf");
+
+                if (System.IO.File.Exists(sLocalizedRtf))
+                {
+                    try
+                    {
+                        System.Diagnostics.Process.Start(sLocalizedRtf);
+                        return;
+                    }
+                    catch
+                    {
+                        // ignore
+                    }
+                }
+            }
+
+            string sEnglishHtml = System.IO.Path.Combine(sLicenceFolder, "licence-en.html");
+
+            try
+            {
+                System.Diagnostics.Process.Start(sEnglishHtml);
+                return;
+            }
+            catch
+            {
+                try
+                {
+                    System.Diagnostics.Process.Start(
+                        "https://interoperable-europe.ec.europa.eu/collection/eupl/eupl-text-eupl-12");
+                    return;
+                }
+                catch
+                {
+                    using (var oAboutForm = new About())
+                    {
+                        oAboutForm.ShowDialog(this);
+                    }
+                }
+            }
         }
 
         //===================================================================================================
