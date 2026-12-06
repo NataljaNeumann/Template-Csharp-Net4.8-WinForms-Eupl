@@ -12,7 +12,7 @@ rem az			Azerbaijani
 rem be			Belarussian
 rem bg			Bulgarian
 rem bn			Bengali Bangla
-rem bo-CN		Tibetan
+rem bo			Tibetan
 rem bs			Bosnian
 rem ca			Catalan
 rem cs			Czech
@@ -28,7 +28,7 @@ rem fa-AF		Dari
 rem fi			Finnish
 rem fil			Fillipino
 rem fr			French
-rem ga-IE		Irish/Gaelish
+rem ga			Irish/Gaelish
 rem he			Hebrew
 rem hi			Hindi
 rem hr			Croatian
@@ -41,14 +41,14 @@ rem it			Italian
 rem ja			Japanese
 rem ka			Georgian
 rem kk			Kazakh
-rem km-KH		Khmer(Kambodia)
+rem km			Khmer
 rem kn			Kannada
 rem ko			Korean
 rem ku-Arab-IQ		Central Curdic (Iraq)
 rem ky			Kyrgyz
 rem la			Latin
 rem lo			Lao
-rem lt			Lituanian
+rem lt			Lithuanian
 rem lv			Latvian
 rem mi			Maori
 rem mk			Mazedonian
@@ -63,7 +63,7 @@ rem nl			Dutch
 rem no			Norsk
 rem or			Odia/Oriya
 rem pa-Arab-PK		Punjabi (Pakistan)
-rem pa-IN		Punjabi (India)
+rem pa			Punjabi (India)
 rem pl			Polish
 rem ps			Pashto
 rem pt			Portugese
@@ -87,22 +87,20 @@ rem ti			Tigrinya
 rem tk			Turkmen
 rem tr			Turk
 rem uk			Ukrainian
-rem ur-PK		Urdu (Pakistan)
+rem ur			Urdu (Pakistan)
 rem uz			Uzbek
 rem vi			Vietnamese
 rem wo			Wolof
 rem yo			Yoruba
-rem zh-CHS		Chinese (Simplified, PRC)
-rem zh-CHT		Chinese (Traditional, Taiwan)
 rem zh-Hans		Chinese (Simplified, PRC)
 rem zh-Hant		Chinese (Traditional, Taiwan)
 
 
-ResxVsCsv --directory Template\Forms --pattern About*resx --addcultures af,am,ar,as,az,be,bg,bn,bo-CN,bs,ca,cs,da,de,dz,el,eo,es,et,fa,fi,fil,fr,ga-IE,he,hi,hr,hu,hy,id,ig,is,it,ja,ka,kk,km-KH,kn,ko,ku-Arab-IQ,ky,la,lo,lt,lv,mi,mk,ml,mn-MN,mr,ms,mt,my,ne,nl,no,or,pa-Arab-PK,pa-IN,pl,fa-AF,ps,pt,quz,ro,ru,rw,sa,sd-Arab,sk,sl,so,sq,sr,sv,sw,ta,tg,th,ti,tk,tr,uk,ur-PK,uz,vi,wo,yo,zh-CHS,zh-CHT
-ResxVsCsv --directory Template\Forms --pattern CultureSelectionForm*resx --addcultures af,am,ar,as,az,be,bg,bn,bo-CN,bs,ca,cs,da,de,dz,el,eo,es,et,fa,fi,fil,fr,ga-IE,he,hi,hr,hu,hy,id,ig,is,it,ja,ka,kk,km-KH,kn,ko,ku-Arab-IQ,ky,la,lo,lt,lv,mi,mk,ml,mn-MN,mr,ms,mt,my,ne,nl,no,or,pa-Arab-PK,pa-IN,pl,fa-AF,ps,pt,quz,ro,ru,rw,sa,sd-Arab,sk,sl,so,sq,sr,sv,sw,ta,tg,th,ti,tk,tr,uk,ur-PK,uz,vi,wo,yo,zh-CHS,zh-CHT
-ResxVsCsv --directory Template\Forms --pattern NewMessageBox*resx --addcultures af,am,ar,as,az,be,bg,bn,bo-CN,bs,ca,cs,da,de,dz,el,eo,es,et,fa,fi,fil,fr,ga-IE,he,hi,hr,hu,hy,id,ig,is,it,ja,ka,kk,km-KH,kn,ko,ku-Arab-IQ,ky,la,lo,lt,lv,mi,mk,ml,mn-MN,mr,ms,mt,my,ne,nl,no,or,pa-Arab-PK,pa-IN,pl,fa-AF,ps,pt,quz,ro,ru,rw,sa,sd-Arab,sk,sl,so,sq,sr,sv,sw,ta,tg,th,ti,tk,tr,uk,ur-PK,uz,vi,wo,yo,zh-CHS,zh-CHT
-ResxVsCsv --directory Template\Forms --pattern MainForm*resx --addcultures af,am,ar,as,az,be,bg,bn,bo-CN,bs,ca,cs,da,de,dz,el,eo,es,et,fa,fi,fil,fr,ga-IE,he,hi,hr,hu,hy,id,ig,is,it,ja,ka,kk,km-KH,kn,ko,ku-Arab-IQ,ky,la,lo,lt,lv,mi,mk,ml,mn-MN,mr,ms,mt,my,ne,nl,no,or,pa-Arab-PK,pa-IN,pl,fa-AF,ps,pt,quz,ro,ru,rw,sa,sd-Arab,sk,sl,so,sq,sr,sv,sw,ta,tg,th,ti,tk,tr,uk,ur-PK,uz,vi,wo,yo,zh-CHS,zh-CHT
-ResxVsCsv --directory Template\Properties --pattern Resources*resx --addcultures af,am,ar,as,az,be,bg,bn,bo-CN,bs,ca,cs,da,de,dz,el,eo,es,et,fa,fi,fil,fr,ga-IE,he,hi,hr,hu,hy,id,ig,is,it,ja,ka,kk,km-KH,kn,ko,ku-Arab-IQ,ky,la,lo,lt,lv,mi,mk,ml,mn-MN,mr,ms,mt,my,ne,nl,no,or,pa-Arab-PK,pa-IN,pl,fa-AF,ps,pt,quz,ro,ru,rw,sa,sd-Arab,sk,sl,so,sq,sr,sv,sw,ta,tg,th,ti,tk,tr,uk,ur-PK,uz,vi,wo,yo,zh-CHS,zh-CHT
+ResxVsCsv --directory Template\Forms --pattern About*resx --addcultures af,am,ar,as,az,be,bg,bn,bo,bs,ca,cs,da,de,dz,el,eo,es,et,fa,fa-AF,fi,fil,fr,ga,he,hi,hr,hu,hy,id,ig,is,it,ja,ka,kk,km,kn,ko,ku-Arab-IQ,ky,la,lo,lt,lv,mi,mk,ml,mn-MN,mr,ms,mt,my,ne,nl,no,or,pa-Arab-PK,pa,pl,ps,pt,quz,ro,ru,rw,sa,sd-Arab,sk,sl,so,sq,sr,sv,sw,ta,tg,th,ti,tk,tr,uk,ur,uz,vi,wo,yo,zh-Hans,zh-Hant
+ResxVsCsv --directory Template\Forms --pattern CultureSelectionForm*resx --addcultures af,am,ar,as,az,be,bg,bn,bo,bs,ca,cs,da,de,dz,el,eo,es,et,fa,fa-AF,fi,fil,fr,ga,he,hi,hr,hu,hy,id,ig,is,it,ja,ka,kk,km,kn,ko,ku-Arab-IQ,ky,la,lo,lt,lv,mi,mk,ml,mn-MN,mr,ms,mt,my,ne,nl,no,or,pa-Arab-PK,pa,pl,ps,pt,quz,ro,ru,rw,sa,sd-Arab,sk,sl,so,sq,sr,sv,sw,ta,tg,th,ti,tk,tr,uk,ur,uz,vi,wo,yo,zh-Hans,zh-Hant
+ResxVsCsv --directory Template\Forms --pattern NewMessageBox*resx --addcultures af,am,ar,as,az,be,bg,bn,bo,bs,ca,cs,da,de,dz,el,eo,es,et,fa,fa-AF,fi,fil,fr,ga,he,hi,hr,hu,hy,id,ig,is,it,ja,ka,kk,km,kn,ko,ku-Arab-IQ,ky,la,lo,lt,lv,mi,mk,ml,mn-MN,mr,ms,mt,my,ne,nl,no,or,pa-Arab-PK,pa,pl,ps,pt,quz,ro,ru,rw,sa,sd-Arab,sk,sl,so,sq,sr,sv,sw,ta,tg,th,ti,tk,tr,uk,ur,uz,vi,wo,yo,zh-Hans,zh-Hant
+ResxVsCsv --directory Template\Forms --pattern MainForm*resx --addcultures af,am,ar,as,az,be,bg,bn,bo,bs,ca,cs,da,de,dz,el,eo,es,et,fa,fa-AF,fi,fil,fr,ga,he,hi,hr,hu,hy,id,ig,is,it,ja,ka,kk,km,kn,ko,ku-Arab-IQ,ky,la,lo,lt,lv,mi,mk,ml,mn-MN,mr,ms,mt,my,ne,nl,no,or,pa-Arab-PK,pa,pl,ps,pt,quz,ro,ru,rw,sa,sd-Arab,sk,sl,so,sq,sr,sv,sw,ta,tg,th,ti,tk,tr,uk,ur,uz,vi,wo,yo,zh-Hans,zh-Hant
+ResxVsCsv --directory Template\Properties --pattern Resources*resx --addcultures af,am,ar,as,az,be,bg,bn,bo,bs,ca,cs,da,de,dz,el,eo,es,et,fa,fa-AF,fi,fil,fr,ga,he,hi,hr,hu,hy,id,ig,is,it,ja,ka,kk,km,kn,ko,ku-Arab-IQ,ky,la,lo,lt,lv,mi,mk,ml,mn-MN,mr,ms,mt,my,ne,nl,no,or,pa-Arab-PK,pa,pl,ps,pt,quz,ro,ru,rw,sa,sd-Arab,sk,sl,so,sq,sr,sv,sw,ta,tg,th,ti,tk,tr,uk,ur,uz,vi,wo,yo,zh-Hans,zh-Hant
 
 
 pause

@@ -101,6 +101,7 @@
     <Compile Include="ThemeManager.cs" />
     <EmbeddedResource Include="Forms\About.af.resx">
       <DependentUpon>About.cs</DependentUpon>
+      <SubType>Designer</SubType>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\About.am.resx">
       <DependentUpon>About.cs</DependentUpon>
@@ -123,7 +124,7 @@
     <EmbeddedResource Include="Forms\About.bn.resx">
       <DependentUpon>About.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\About.bo-CN.resx">
+    <EmbeddedResource Include="Forms\About.bo.resx">
       <DependentUpon>About.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\About.bs.resx">
@@ -177,9 +178,6 @@
       <DependentUpon>About.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\About.he.resx">
-      <DependentUpon>About.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Forms\About.hi-Latn.resx">
       <DependentUpon>About.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\About.hi.resx">
@@ -254,7 +252,7 @@
     <EmbeddedResource Include="Forms\About.ml.resx">
       <DependentUpon>About.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\About.mn.resx">
+    <EmbeddedResource Include="Forms\About.mn-MN.resx">
       <DependentUpon>About.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\About.mr.resx">
@@ -362,7 +360,7 @@
     <EmbeddedResource Include="Forms\About.uk.resx">
       <DependentUpon>About.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\About.ur-PK.resx">
+    <EmbeddedResource Include="Forms\About.ur.resx">
       <DependentUpon>About.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\About.uz.resx">
@@ -377,10 +375,10 @@
     <EmbeddedResource Include="Forms\About.yo.resx">
       <DependentUpon>About.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\About.zh-CHS.resx">
+    <EmbeddedResource Include="Forms\About.zh-Hans.resx">
       <DependentUpon>About.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\About.zh-CHT.resx">
+    <EmbeddedResource Include="Forms\About.zh-Hant.resx">
       <DependentUpon>About.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\CultureSelectionForm.af.resx">
@@ -407,7 +405,7 @@
       <DependentUpon>CultureSelectionForm.cs</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\CultureSelectionForm.bo-CN.resx">
+    <EmbeddedResource Include="Forms\CultureSelectionForm.bo.resx">
       <DependentUpon>CultureSelectionForm.cs</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
@@ -499,7 +497,7 @@
       <DependentUpon>CultureSelectionForm.cs</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\CultureSelectionForm.km-KH.resx">
+    <EmbeddedResource Include="Forms\CultureSelectionForm.km.resx">
       <DependentUpon>CultureSelectionForm.cs</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
@@ -551,7 +549,7 @@
       <DependentUpon>CultureSelectionForm.cs</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\CultureSelectionForm.pa-IN.resx">
+    <EmbeddedResource Include="Forms\CultureSelectionForm.pa.resx">
       <DependentUpon>CultureSelectionForm.cs</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
@@ -662,7 +660,7 @@
       <DependentUpon>CultureSelectionForm.cs</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\CultureSelectionForm.ga-IE.resx">
+    <EmbeddedResource Include="Forms\CultureSelectionForm.ga.resx">
       <DependentUpon>CultureSelectionForm.cs</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
@@ -732,15 +730,15 @@
       <DependentUpon>CultureSelectionForm.cs</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\CultureSelectionForm.ur-PK.resx">
+    <EmbeddedResource Include="Forms\CultureSelectionForm.ur.resx">
       <DependentUpon>CultureSelectionForm.cs</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\CultureSelectionForm.zh-CHS.resx">
+    <EmbeddedResource Include="Forms\CultureSelectionForm.zh-Hans.resx">
       <DependentUpon>CultureSelectionForm.cs</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\CultureSelectionForm.zh-CHT.resx">
+    <EmbeddedResource Include="Forms\CultureSelectionForm.zh-Hant.resx">
       <DependentUpon>CultureSelectionForm.cs</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
@@ -768,7 +766,7 @@
       <DependentUpon>NewMessageBox.cs</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\NewMessageBox.bo-CN.resx">
+    <EmbeddedResource Include="Forms\NewMessageBox.bo.resx">
       <DependentUpon>NewMessageBox.cs</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
@@ -856,7 +854,7 @@
       <DependentUpon>NewMessageBox.cs</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\NewMessageBox.km-KH.resx">
+    <EmbeddedResource Include="Forms\NewMessageBox.km.resx">
       <DependentUpon>NewMessageBox.cs</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
@@ -900,7 +898,7 @@
       <DependentUpon>NewMessageBox.cs</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\NewMessageBox.pa-IN.resx">
+    <EmbeddedResource Include="Forms\NewMessageBox.pa.resx">
       <DependentUpon>NewMessageBox.cs</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
@@ -1012,7 +1010,7 @@
       <DependentUpon>NewMessageBox.cs</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\NewMessageBox.ga-IE.resx">
+    <EmbeddedResource Include="Forms\NewMessageBox.ga.resx">
       <DependentUpon>NewMessageBox.cs</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
@@ -1075,7 +1073,7 @@
       <DependentUpon>NewMessageBox.cs</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\NewMessageBox.ur-PK.resx">
+    <EmbeddedResource Include="Forms\NewMessageBox.ur.resx">
       <DependentUpon>NewMessageBox.cs</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
@@ -1095,11 +1093,11 @@
       <DependentUpon>NewMessageBox.cs</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\NewMessageBox.zh-CHS.resx">
+    <EmbeddedResource Include="Forms\NewMessageBox.zh-Hans.resx">
       <DependentUpon>NewMessageBox.cs</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\NewMessageBox.zh-CHT.resx">
+    <EmbeddedResource Include="Forms\NewMessageBox.zh-Hant.resx">
       <DependentUpon>NewMessageBox.cs</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
