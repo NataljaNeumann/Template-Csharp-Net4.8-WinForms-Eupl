@@ -11,7 +11,7 @@ using System.Resources;
 // Attribute gesteuert. Ändern Sie diese Attributwerte, um die Informationen zu ändern,
 // die mit einer Assembly verknüpft sind.
 [assembly: AssemblyTitle("App Template")]
-[assembly: AssemblyDescription("A template for creating multilingual apps under gnu gpl2.0-or-later")]
+[assembly: AssemblyDescription("A template for creating multilingual apps under EUPL")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("")]
 [assembly: AssemblyProduct("App template")]
