@@ -1223,6 +1223,15 @@
     <None Include="Licence\licence-en.html">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
+    <None Include="Licence\licence-de.html">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Licence\licence-es.html">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Licence\licence-fr.html">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
     <Content Include="Readme-Developer.txt" />
     <None Include="Readme.html">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
