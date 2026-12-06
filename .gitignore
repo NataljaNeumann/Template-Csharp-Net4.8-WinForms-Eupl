@@ -1,9 +1,10 @@
-*/obj/**
-*/bin/Release/**
-*/bin/Debug/**
+**/obj/**
+**/Release/**
+**/Debug/**
 */bin/*.zip
 **/.vs/**
 Backup/**
+*.msi
 *.csv
 *.exe
 *.dll
