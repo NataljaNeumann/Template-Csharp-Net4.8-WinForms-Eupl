@@ -3,10 +3,11 @@
 This is a template for a multilingual .Net Windows apps based on WinForms, EU Public Licence (EUPL), C#
 
  - The solution compiles with VS2026 community edition
- - Rename the "Template" folder to the name that you need
+ - Rename the "Template" folder, project and solution files to the name that you need
  - Search and replace the "Template" in all folders by the name of your own app.
+ - Name the publisher in assembly info
  - Design your icon using the Gimp app.
- - Write your own Readme.html in Project folder, at the moment it contains a copy of the licence.
+ - Write your own Readme.html in project folder, at the moment it contains a copy of the licence.
  - Write your own readme.md in the main folder. This is displayed at github.
  - Scalable vector graphics can be designed using Inkscape App.
  - Some useful tools that are used in project can be found in repositories of https://github.com/NataljaNeumann
