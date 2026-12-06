@@ -2,7 +2,7 @@
 applyTo: "**/*.cs"
 ---
 
-<!-- This project is licensed under EUPL. See ../../LICENCE.TXT for the complete license text. -->
+<!-- This project is licensed under EUPL. See ../../Licence/EUPL-en.rtf for the complete license text. -->
 
 # General Instructions
 
@@ -49,4 +49,4 @@ Avoid known security issues. Explicitly create tests for testing security, if se
 This project is licensed under EUPL.
 
 Generated or modified source code must remain compatible with the project's license. 
-Preserve existing copyright and license notices. See [`LICENCE.TXT`](../../LICENCE.TXT) for the complete license text.
+Preserve existing copyright and license notices. See [`EUPL-en.rtf`](../../Licence/EUPL-en.rtf) for the complete license text.
