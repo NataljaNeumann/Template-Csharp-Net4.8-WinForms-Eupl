@@ -1,5 +1,5 @@
 cd /d "%~dp0"
-"C:\Users\Alex\source\repos\CreateMsiFromFolder\CreateMsiFromFolder\bin\Release\CreateMsiFromFolder.exe" ^
+CreateMsiFromFolder.exe ^
   --releasedir Template\bin\Release ^
   --outputdir Template.Setup ^
   --wixproj Template.Setup.wixproj ^
