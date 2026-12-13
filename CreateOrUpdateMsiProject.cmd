@@ -1,3 +1,33 @@
 cd /d "%~dp0"
-CreateMsiFromFolder --releasedir Template\bin\Release --outputdir Template.Setup --wixproj Template.Setup.wixproj --startupproj Template.csproj --wxsfile Template.wxs --licencefile Licence\EUPL-en.rtf --applicationname Template --skippdb yes
+"C:\Users\Alex\source\repos\CreateMsiFromFolder\CreateMsiFromFolder\bin\Release\CreateMsiFromFolder.exe" ^
+  --releasedir Template\bin\Release ^
+  --outputdir Template.Setup ^
+  --wixproj Template.Setup.wixproj ^
+  --startupproj Template.csproj ^
+  --wxsfile Template.wxs ^
+  --applicationname Template ^
+  --skippdb yes ^
+  --licencefile Licence\EUPL-en.rtf ^
+  --localizedlicense bg-BG Licence\EUPL-bg.rtf ^
+  --localizedlicense cs-CZ Licence\EUPL-cs.rtf ^
+  --localizedlicense da-DK Licence\EUPL-da.rtf ^
+  --localizedlicense de-DE Licence\EUPL-de.rtf ^
+  --localizedlicense el-GR Licence\EUPL-el.rtf ^
+  --localizedlicense es-ES Licence\EUPL-es.rtf ^
+  --localizedlicense et-EE Licence\EUPL-et.rtf ^
+  --localizedlicense fi-FI Licence\EUPL-fi.rtf ^
+  --localizedlicense fr-FR Licence\EUPL-fr.rtf ^
+  --localizedlicense hr-HR Licence\EUPL-hr.rtf ^
+  --localizedlicense hu-HU Licence\EUPL-hu.rtf ^
+  --localizedlicense it-IT Licence\EUPL-it.rtf ^
+  --localizedlicense lv-LV Licence\EUPL-lv.rtf ^
+  --localizedlicense mt-MT Licence\EUPL-mt.rtf ^
+  --localizedlicense nl-NL Licence\EUPL-nl.rtf ^
+  --localizedlicense pl-PL Licence\EUPL-pl.rtf ^
+  --localizedlicense pt-PT Licence\EUPL-pt.rtf ^
+  --localizedlicense pt-BR Licence\EUPL-pt.rtf ^
+  --localizedlicense ro-RO Licence\EUPL-ro.rtf ^
+  --localizedlicense sk-SK Licence\EUPL-sk.rtf ^
+  --localizedlicense sl-SI Licence\EUPL-sl.rtf ^
+  --localizedlicense sv-SE Licence\EUPL-sv.rtf
 pause
